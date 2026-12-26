@@ -1,0 +1,31 @@
+{
+  "name": "gostep",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "arena": "vite-node scripts/arena.ts",
+    "check:browser": "vite-node scripts/browser-check.ts"
+  },
+  "dependencies": {
+    "@fontsource/ma-shan-zheng": "^6.0.0",
+    "@fontsource/noto-serif-sc": "^6.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "playwright-core": "^1.66.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vite-node": "^6.0.0",
+    "vitest": "^5.1.2"
+  }
+}
